@@ -87,10 +87,3 @@ Created by Your Name - feel free to reach out!
 
 ---
 
-Just replace these placeholders before pushing:
-
-- `https://https://todo-2-1q9d.onrender.com/` → Your deployed app URL (Render)
-- `https://github.com/ASISH5E5/WhatNext.git` → Your repo URL
-- `[Asish](https://github.com/ASISH5E5)` → Your name and GitHub profile link
-
-
