@@ -93,5 +93,4 @@ Just replace these placeholders before pushing:
 - `https://github.com/ASISH5E5/WhatNext.git` → Your repo URL
 - `[Asish](https://github.com/ASISH5E5)` → Your name and GitHub profile link
 
-Let me know if you want me to generate a version with badges, screenshots, or shorter!
 
